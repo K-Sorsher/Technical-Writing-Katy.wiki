@@ -1,3 +1,10 @@
+# Table of Contents
+1. [Wiki Editor Basics](Wiki-Editor-Basics)
+2. [Just Learning About Titles and Text](Just-Learning-About-Titles-and-Text)
+3. [Example of a Table in Wiki editor](Example-of-a-Table-in-Wiki-editor)
+4. [Example of an Image in Wiki editor](Example-of-an-Image-in-Wiki-editor)
+5. [Example of a Mailto Link in Wiki editor](Example-of-a-Mailto-Link-in-Wiki-editor)
+
 # Wiki Editor Basics
 
 ## Just Learning About Titles and Text
