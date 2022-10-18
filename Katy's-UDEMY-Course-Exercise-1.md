@@ -1,5 +1,7 @@
-# This is my title
-## This is my subtitle
+# Wiki Editor Basics
+
+## Just Learning About Titles and Text
+
 This is just a regular paragraph text here. This is easy.
 
 ## Example of a Table in Wiki editor
