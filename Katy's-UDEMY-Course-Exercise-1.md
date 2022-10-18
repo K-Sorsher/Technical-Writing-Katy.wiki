@@ -10,4 +10,10 @@ This is just a regular paragraph text here. This is easy.
 | Laptop | Compatible | Tables in Wiki Editor will be visible on laptop computers |
 | Mobile Device | Non-Compatible | Tables created in Wiki Editor will not be displayed on mobile devices. Use something else |
 
+## Example of an Image in Wiki editor
+
 ![This is a logo of my cake business - KutiePie](https://github.com/K-Sorsher/Technical-Writing-Katy/blob/main/%E2%80%8F%E2%80%8F%D7%9C%D7%9B%D7%99%D7%93%D7%94.JPG)
+
+## Example of a Mailto Link in Wiki editor
+
+Email me at [k.sorsher@gmail.com](mailto:k.sorsher@gmail.com) for more details
