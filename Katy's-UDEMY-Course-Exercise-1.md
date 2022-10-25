@@ -31,6 +31,6 @@ Email me at [k.sorsher@gmail.com](mailto:k.sorsher@gmail.com) for more details
 
 <div align="left">
    <a href="https://www.youtube.com/watch?v=lDK9QqIzhwk">
-      <img src="https://img.youtube.com/vi/lDK9QqIzhwk" style="width:100%;">
+      <img src="https://img.youtube.com/vi/lDK9QqIzhwk/0.jpg" style="width:100%;">
    </a>
 </div>
