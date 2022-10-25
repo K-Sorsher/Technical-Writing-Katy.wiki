@@ -26,3 +26,11 @@ This is just a regular paragraph text here. This is easy.
 ## Example of a Mailto Link in Wiki editor
 
 Email me at [k.sorsher@gmail.com](mailto:k.sorsher@gmail.com) for more details
+
+## Example of Including a YouTube Video Reference
+
+<div align="left">
+   <a href="https://www.youtube.com/watch?v=lDK9QqIzhwk">
+      <img src="https://img.youtube.com/vi/lDK9QqIzhwk" style="width:100%;">
+   </a>
+</div>
