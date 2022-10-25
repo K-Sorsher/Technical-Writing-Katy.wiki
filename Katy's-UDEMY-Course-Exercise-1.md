@@ -29,6 +29,8 @@ Email me at [k.sorsher@gmail.com](mailto:k.sorsher@gmail.com) for more details
 
 ## Example of Including a YouTube Video Reference
 
+Yes, I believe this is the greatest song ever! 
+
 <div align="left">
    <a href="https://www.youtube.com/watch?v=lDK9QqIzhwk">
       <img src="https://img.youtube.com/vi/lDK9QqIzhwk/0.jpg" style="width:100%;">
